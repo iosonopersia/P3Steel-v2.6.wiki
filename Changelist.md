@@ -1,3 +1,5 @@
+## _**New updates are yet to come: have a look at the [develop](https://github.com/iosonopersia/P3Steel-v2.6/blob/develop/README.md) branch!**_
+
 ### Changes with respect to the [2.5 DXL version by AndrewBCN](http://reprap.org/wiki/P3Steel#Frame_versions):
 _[P3Steel lasercut version 2.5 DXL by AndrewBCN is licensed under the Creative Commons - Attribution - Non-Commercial license.]_
 
