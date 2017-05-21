@@ -17,4 +17,4 @@
 ### toolson:
 **Printed parts have been designed by [toolson](https://www.thingiverse.com/thing:1054909) on Thingiverse.com.**
 
-<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/3.0/88x31.png" /></a><br />[P3steel - toolson edition by toolson](https://www.thingiverse.com/thing:1054909) is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/">Creative Commons - Attribution-Non-Commercial 3.0 International License</a>.
+<a rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/3.0/88x31.png" /></a><br />[P3steel - toolson edition by toolson](https://www.thingiverse.com/thing:1054909) is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/">Creative Commons - Attribution-Non-Commercial 3.0 International License</a>.
