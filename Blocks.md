@@ -1,10 +1,10 @@
-**Here's an up-to-date list of all the blocks:**
+**Here's an up-to-date list of all the blocks. You can make YOUR FRAME just by importing in a .dxf file all the blocks that you want (you'll find them in the /blocks subfolder). WARNING: take care to import the REQUIRED blocks as many times as suggested inside the brackets!**
 
 ### Frame
 - front_frame (**x1**) **REQUIRED**
 - right_frame (**x1**) **REQUIRED**
 - left_frame (**x1**) **REQUIRED**
-- base_frame_reinforcement (**x4**)
+- base_frame_reinforcement (**x4** or **x2**)
 - spool_holder_bracket (**x2**)
 
 ***
