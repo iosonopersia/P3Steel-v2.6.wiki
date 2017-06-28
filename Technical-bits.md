@@ -14,6 +14,4 @@
 
 7. The design was saved and exported in the following formats:
     - DXF;
-    - DWG;
-    - PDF;
     - PNG.
