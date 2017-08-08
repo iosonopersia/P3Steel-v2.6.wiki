@@ -1,5 +1,3 @@
-## _**New updates are yet to come: have a look at the [develop](https://github.com/iosonopersia/P3Steel-v2.6/blob/develop/README.md) branch!**_
-
 ### Changes with respect to the [2.5 DXL version by AndrewBCN](http://reprap.org/wiki/P3Steel#Frame_versions):
 _[P3Steel lasercut version 2.5 DXL by AndrewBCN is licensed under the Creative Commons - Attribution - Non-Commercial license.]_
 
@@ -21,8 +19,6 @@ _[P3Steel lasercut version 2.5 DXL by AndrewBCN is licensed under the Creative C
 
 ### **_MODIFICATIONS_**
 
-1. [Initial commit] I've changed the position of some elements in order to lessen the impact of the already listed adds;
+1. [Initial commit] I've modified the Y-idler element. I've enlarged it a little just to be able to move the bearing fixing hole. The hole was moved down and forward (just like [toolson](http://www.thingiverse.com/thing:1031144) did with his printed parts), then its diameter was reduced to 3.2mm. This way, to assemble the mechanical parts of the printer, only M3 screws are needed. It's recommended to use a 20 teeth GT2 pulley with a 3mm bore bearing to avoid micro-vibrations caused by the non-flat side of the belt running around the flat surface of a normal bearing. Otherwise you can also use the 5mm bore version of the 20 teeth bearing, having firstly drilled the hole up to that diameter.
 
-2. [Initial commit] I've modified the Y-idler element. I've enlarged it a little just to be able to move the bearing fixing hole. The hole was moved down and forward (just like [toolson](http://www.thingiverse.com/thing:1031144) did with his printed parts), then its diameter was reduced to 3.2mm. This way, to assemble the mechanical parts of the printer, only M3 screws are needed. It's recommended to use a 20 teeth GT2 pulley with a 3mm bore bearing to avoid micro-vibrations caused by the non-flat side of the belt running around the flat surface of a normal bearing. Otherwise you can also use the 5mm bore version of the 20 teeth bearing, having firstly drilled the hole up to that diameter.
-
-3. [21/05/2017] I've moved the Arduino MEGA 2560 fixing holes (this should avoid the need of printing [this offset adapter](https://www.thingiverse.com/thing:1052156) from toolson).
+2. [21/05/2017] I've moved the Arduino MEGA 2560 fixing holes (this should avoid the need of printing [this offset adapter](https://www.thingiverse.com/thing:1052156) from toolson). Now it's possible to screw in the correct position an Arduino MEGA 2560 to the side of the frame you prefer.
