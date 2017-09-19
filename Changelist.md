@@ -11,6 +11,8 @@ _[P3Steel lasercut version 2.5 DXL by AndrewBCN is licensed under the Creative C
 
 4. [Initial commit] Two elements added to reinforce the frame base (with their respective fixing holes);
 
+5. [19/09/2017] There are now two variants of the Y idler: one with a 3mm hole diameter and one with a 5mm hole diameter;
+
 ### **_DELETIONS_**
 
 1. [Initial commit] Both fixing holes for NEMA17 motors in the lateral panels were eliminated (they both were in rather uncomfortable positions, moreover one of them turned out to be useless because of the mounting position of the power supply which covers it almost completely);
