@@ -23,7 +23,7 @@
 ### Y axis
 - Y_axis_base (**x2**) **REQUIRED**
 - Y_axis_idler (**x2**) ([alternative](https://www.thingiverse.com/thing:1031144))
-- Y_axis_rod_end (**x4**) ([alternative](https://www.thingiverse.com/thing:377152))
+- Y_axis_rod_end (**x4**) ([alternative 1](https://www.thingiverse.com/thing:377152)) ([alternative 2](https://www.thingiverse.com/thing:548320))
 - NEMA17_fixing_plate_Y_axis (**x2**) **REQUIRED**
 
 ***
