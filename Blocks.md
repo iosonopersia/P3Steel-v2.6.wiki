@@ -21,7 +21,8 @@
 ***
 
 ### Y axis
-- `Y_axis_base` (**x2**) **REQUIRED**
+- `Y_axis_base_front` (**x1**) **REQUIRED**
+- `Y_axis_base_rear` (**x1**) **REQUIRED**
 - `Y_axis_idler_3mm_hole` / `Y_axis_idler_5mm_hole` (**x2**) ([alternative](https://www.thingiverse.com/thing:1031144))
 - `Y_axis_rod_end` (**x4**) ([alternative 1](https://www.thingiverse.com/thing:377152)) ([alternative 2](https://www.thingiverse.com/thing:548320))
 - `NEMA17_fixing_plate_Y_axis` (**x2**) **REQUIRED**
@@ -29,7 +30,7 @@
 ***
 
 ### Z axis
-- Z_axis_top (**x2**) **REQUIRED**
-- Z_axis_top_rod_end (**x2**) ([alternative](https://www.thingiverse.com/thing:425388))
-- NEMA17_fixing_plate_Z_axis (**x2**) **REQUIRED**
+- `Z_axis_top` (**x2**) **REQUIRED**
+- `Z_axis_top_rod_end` (**x2**) ([alternative](https://www.thingiverse.com/thing:425388))
+- `NEMA17_fixing_plate_Z_axis` (**x2**) **REQUIRED**
 - NEMA17_fixing_plate_support (**x4**) **REQUIRED**
