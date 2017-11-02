@@ -33,4 +33,4 @@
 - `Z_axis_top` (**x2**) **REQUIRED**
 - `Z_axis_top_rod_end` (**x2**) ([alternative](https://www.thingiverse.com/thing:425388))
 - `NEMA17_fixing_plate_Z_axis` (**x2**) **REQUIRED**
-- NEMA17_fixing_plate_support (**x4**) **REQUIRED**
+- `NEMA17_fixing_plate_support` (**x4**) **REQUIRED**
