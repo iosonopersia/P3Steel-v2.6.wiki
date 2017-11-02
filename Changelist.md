@@ -19,8 +19,14 @@ _[P3Steel lasercut version 2.5 DXL by AndrewBCN is licensed under the Creative C
 
 2. [Initial commit] Some holes in the front and back base panel were eliminated because of them being too close to the fixing holes previously added (see 4) );
 
+3. [02/11/2017] I've deleted the big hole behind the Arduino Mega 2560 fixing zone (left and right frame), that was first made by AndrewBCN in his 2.5 version of the frame. I've left both versions available for the download in the blocks directory. Choose the one you prefer!
+
 ### **_MODIFICATIONS_**
 
-1. [Initial commit] I've modified the Y-idler element. I've enlarged it a little just to be able to move the bearing fixing hole. The hole was moved down and forward (just like [toolson](http://www.thingiverse.com/thing:1031144) did with his printed parts), then its diameter was reduced to 3.2mm. This way, to assemble the mechanical parts of the printer, only M3 screws are needed. It's recommended to use a 20 teeth GT2 pulley with a 3mm bore bearing to avoid micro-vibrations caused by the non-flat side of the belt running around the flat surface of a normal bearing. Otherwise you can also use the 5mm bore version of the 20 teeth bearing, having firstly drilled the hole up to that diameter.
+1. [Initial commit] I've modified the Y-idler element. I've enlarged it a little just to be able to move the bearing fixing hole. The hole was moved down and forward (just like [toolson](http://www.thingiverse.com/thing:1031144) did with his printed parts), then its diameter was reduced to 3.2mm. This way, to assemble the mechanical parts of the printer, only M3 screws are needed. It's recommended to use a 20 teeth GT2 pulley with a 3mm bore bearing to avoid micro-vibrations caused by the non-flat side of the belt running around the flat surface of a normal bearing. Otherwise you can also use the 5mm bore version of the 20 teeth bearing, having firstly drilled the hole up to that diameter;
 
-2. [21/05/2017] I've moved the Arduino MEGA 2560 fixing holes (this should avoid the need of printing [this offset adapter](https://www.thingiverse.com/thing:1052156) from toolson). Now it's possible to screw in the correct position an Arduino MEGA 2560 to the side of the frame you prefer.
+2. [21/05/2017] I've moved the Arduino MEGA 2560 fixing holes (this should avoid the need of printing [this offset adapter](https://www.thingiverse.com/thing:1052156) from toolson). Now it's possible to screw in the correct position an Arduino MEGA 2560 to the side of the frame you prefer;
+
+3. [02/11/2017] I've made two distinct versions of Y_axis_base block: one is in the front (with fixing holes for the two reinforcement blocks and fixing holes for a LCD case), while the other is in the rear (with fixing holes for Y endstop mount);
+
+4. [02/11/2017] I've enlarged (from 15mm to 20mm) the width of the holes behind the two Z axis stepper motors: they did not permit the 4pin Dupont connector of the steppers to pass through them.
