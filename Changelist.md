@@ -13,6 +13,8 @@ _[P3Steel lasercut version 2.5 DXL by AndrewBCN is licensed under the Creative C
 
 5. [19/09/2017] There are now two variants of the Y idler: one with a 3mm hole diameter and one with a 5mm hole diameter;
 
+6. [05/11/2017] Two holes added in the center of the print bed: now it's possible to fix the "Y idler" printed part to the print bed in both directions, forwards or backwards;
+
 ### **_DELETIONS_**
 
 1. [Initial commit] Both fixing holes for NEMA17 motors in the lateral panels were eliminated (they both were in rather uncomfortable positions, moreover one of them turned out to be useless because of the mounting position of the power supply which covers it almost completely);
