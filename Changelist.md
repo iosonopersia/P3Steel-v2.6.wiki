@@ -31,4 +31,6 @@ _[P3Steel lasercut version 2.5 DXL by AndrewBCN is licensed under the Creative C
 
 3. [02/11/2017] I've made two distinct versions of Y_axis_base block: one is in the front (with fixing holes for the two reinforcement blocks and fixing holes for a LCD case), while the other is in the rear (with fixing holes for Y endstop mount);
 
-4. [02/11/2017] I've enlarged the width (_from 15mm to 25mm_) and the height (_from 8mm to 12mm_) of the holes behind the two Z axis stepper motors: they did not permit the 4pin Dupont connector of the steppers to pass through them.
+4. [02/11/2017] I've enlarged the width (_from 15mm to 25mm_) and the height (_from 8mm to 12mm_) of the holes behind the two Z axis stepper motors: they did not permit the 4pin Dupont connector of the steppers to pass through them;
+
+5. [11/11/2017] I've enlarged a bit two of the holes in the print bed: now they're symmetrical and the bed is a little less heavy.
