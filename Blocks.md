@@ -11,12 +11,10 @@
 
 ### Print bed (4_points_only)
 - `print_bed` (**x1**) **REQUIRED**
-- `print_bed_bearing_clamp` (**x4**) ([alternative](https://www.thingiverse.com/thing:1015089))
 
 ### Print bed (3_or_4_points)
 - `print_bed` (**x1**) **REQUIRED**
 - `adapter` (**x1**)
-- `print_bed_bearing_clamp` (**x4**) ([alternative](https://www.thingiverse.com/thing:1015089))
 
 ***
 
