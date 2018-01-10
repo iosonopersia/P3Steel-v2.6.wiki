@@ -21,7 +21,9 @@ _[P3Steel lasercut version 2.5 DXL by AndrewBCN is licensed under the Creative C
 
 2. [Initial commit] Some holes in the front and back base panel were eliminated because of them being too close to the fixing holes previously added (see 4) );
 
-3. [02/11/2017] I've deleted the big hole behind the Arduino Mega 2560 fixing zone (left and right frame), that was first made by AndrewBCN in his 2.5 version of the frame. I've left both versions available for the download in the blocks directory. Choose the one you prefer!
+3. [02/11/2017] I've deleted the big hole behind the Arduino Mega 2560 fixing zone (left and right frame), that was first made by AndrewBCN in his 2.5 version of the frame. I've left both versions available for the download in the blocks directory. Choose the one you prefer;
+
+4. [10/01/2018] I've deleted the `print_bed_bearing_clamp` block since it turned out not to be a good solution in practice. It's way better to 3Dprint one of the bearing clamp designs inside `printed_parts` folder!
 
 ### **_MODIFICATIONS_**
 
