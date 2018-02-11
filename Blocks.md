@@ -2,8 +2,8 @@
 
 ### Frame
 - `front_frame` (**x1**) **REQUIRED**
-- `right_frame` / `right_frame_without_hole` (**x1**) **REQUIRED**
-- `left_frame` / `left_frame_without_hole` (**x1**) **REQUIRED**
+- `PSU_lateral_frame` (**x1**) **REQUIRED**
+- `ArduinoMega_lateral_frame` / `ArduinoMega_lateral_frame_without_hole` (**x1**) **REQUIRED**
 - `base_frame_reinforcement` (**x4** or **x2**)
 - `spool_holder_bracket` (**x2**) ([alternative](https://www.thingiverse.com/thing:531396))
 
