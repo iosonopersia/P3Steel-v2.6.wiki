@@ -2,6 +2,9 @@
 
 > **This is a list of the pieces you will need to buy in order to build a P3Steel v2.6 printer. My suggestion is to buy some more of them just to be safe in case something gets lost or broken.**
 
+## Screws and fasteners
+**Have a look here: [Screws and fasteners](https://github.com/iosonopersia/P3Steel-v2.6/wiki/Screws-and-fasteners).**
+
 ## Mechanics
 |Piece|Notes|Quantity|
 |-----|:---:|-------:|
