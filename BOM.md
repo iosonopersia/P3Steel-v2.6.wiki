@@ -1,11 +1,8 @@
 # Bill Of Materials
 
-**This is a list of the pieces you will need to buy in order to build a P3Steel v2.6 printer. My suggestion is to buy some more of them just to be safe in case something gets lost or broken.**
+This is a list of the pieces you will need to buy.
 
-***
-
-## Screws and fasteners
-**Have a look here: [Screws and fasteners](https://github.com/iosonopersia/P3Steel-v2.6/wiki/Screws-and-fasteners).**
+My suggestion is to buy **some more of them** just to be safe in case something gets lost or broken.
 
 ***
 
@@ -46,3 +43,8 @@
 |IEC plug for Power Supply|---|x1|
 |Cable-ties|---|a few|
 |Braided sleeved tube to hold hotend cables|6mm diameter|2 meters|
+
+***
+
+## Screws and fasteners
+**Have a look here: [Screws and fasteners](https://github.com/iosonopersia/P3Steel-v2.6/wiki/Screws-and-fasteners).**
