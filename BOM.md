@@ -14,7 +14,7 @@
 |----|:---:|-------:|
 |Aluminum Flexible Coupler for Z axis|M5-M5|x2|
 |LM8UU linear bearings|---|x12|
-|GT2 timing belt|6mm wide, 2mm pitch|3 meters|
+|GT2 timing belt|6mm wide, 2mm pitch|2.5 meters|
 |GT2 pulleys for stepper motors|20 teeth, 5mm bore|x2|
 |GT2 idler wheel pulley|20 teeth, 3mm bore|x2|
 |MK8 drive gear for extruder motor|5mm bore, (1,75mm filament)|x1|
@@ -22,7 +22,7 @@
 |Pushfit for Bowden extruder|M3x4mm|x2|
 |608ZZ radial bearing for Bowden extruder|---|x1|
 |625ZZ radial bearing for Bowden extruder|---|x1|
-|Hardened INOX steel smooth rods|2x330mm, 2x350mm, 2x380mm|3 meters|
+|Hardened INOX steel smooth rods|2x330mm, 2x350mm, 2x380mm|2.5 meters|
 |INOX steel M5 threaded rod|2x330mm|1 meter|
 |Glass bed|200x200x3mm|x1|
 
