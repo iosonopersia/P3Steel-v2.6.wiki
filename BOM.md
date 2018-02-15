@@ -15,7 +15,7 @@
 |GT2 idler wheel pulley|20 teeth, 3mm bore|x2|
 |MK8 drive gear for extruder motor|5mm bore, (1,75mm filament)|x1|
 |Ball pen springs for Bowden extruder and Z-Endstop trigger|Identical one to the others|x3|
-|Pushfit for Bowden extruder <img src="http://i.ebayimg.com/images/g/pwsAAOSwHYpaNsNH/s-l500.jpg" height="120" width="120">|M5x4mm|x2|
+|Pushfit for Bowden extruder <img src="http://i.ebayimg.com/images/g/pwsAAOSwHYpaNsNH/s-l500.jpg" height="120" width="120">|M3x4mm|x2|
 |608ZZ radial bearing for Bowden extruder|---|x1|
 |625ZZ radial bearing for Bowden extruder|---|x1|
 |Hardened INOX steel smooth rods|Z:[2x330mm] Y:[2x350mm] X:[2x380mm]|3 meters|
@@ -36,7 +36,7 @@
 |RAMPS 1.4 board|with jumpers|x1|
 |Arduino Mega 2560|---|x1|
 |Switching Power Supply|12V 30A|x1|
-|30A switch|---|x1|
+|220V current switch|---|x1|
 |IEC plug for Power Supply|---|x1|
 |Cable-ties|---|a few|
 |Braided sleeved tube to hold hotend cables|6mm diameter|2 meters|
