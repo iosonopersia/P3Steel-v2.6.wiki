@@ -19,7 +19,7 @@ My suggestion is to buy **some more of them** just to be safe in case something 
 |Pushfit for Bowden extruder|M3x4mm|x2|
 |608ZZ radial bearing for Bowden extruder|---|x1|
 |625ZZ radial bearing for Bowden extruder|---|x1|
-|Hardened INOX steel smooth rods|2x330mm, 2x350mm, 2x380mm|2.5 meters|
+|Hardened INOX steel smooth rods (8mm diameter)|2x330mm, 2x350mm, 2x380mm|2.5 meters|
 |INOX steel M5 threaded rod|2x330mm|1 meter|
 |Glass bed|200x200x3mm|x1|
 
