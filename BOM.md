@@ -35,7 +35,7 @@ My suggestion is to buy **some more of them** just to be safe in case something 
 |Solid State Relais for heating the hotbed|12V|x1|
 |MK3 3mm black aluminum heated bed|220x220mm|x1|
 |40mm 12V fan to cooldown electronics|---|x2|
-|Stepper motor drivers DRV8825|with aluminum heatsinks|x4|
+|DRV8825 stepper motor drivers|with aluminum heatsinks|x4|
 |RAMPS 1.4 board|with jumpers|x1|
 |Arduino Mega 2560|---|x1|
 |Switching Power Supply|12V 30A|x1|
