@@ -28,7 +28,7 @@ My suggestion is to buy **some more of them** just to be safe in case something 
 ## Electronics
 |Part|Notes|Quantity|
 |----|:---:|-------:|
-|JHead-style Hotend|with PTFE (Teflon) tube|x1|
+|JHead-style Hotend with PTFE tube|1.75mm filament, 0.4mm nozzle|x1|
 |NEMA 17 200 steps (17HS4417P1)|with 4pin Dupont connectors|x5|
 |Mechanical endstops|---|x3|
 |Thermistor (for Heated Bed and Hotend)|B:3950, 100KOhm|x2|
