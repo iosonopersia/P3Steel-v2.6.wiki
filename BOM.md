@@ -1,5 +1,7 @@
 # Bill Of Materials
 
+*[Here's the BOM made by toolson](http://scheuten.me/?p=745)*
+
 This is a list of the pieces you will need to buy.
 
 My suggestion is to buy **some more of them** just to be safe in case something gets lost or broken.
