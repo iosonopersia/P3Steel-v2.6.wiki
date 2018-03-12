@@ -5,7 +5,7 @@
 * X Carriage (remixed from [Draman](https://www.thingiverse.com/Draman/about))
 * Y Endstop
 * Y Tensioner (remixed from [Mak-a-face](https://www.thingiverse.com/Mak-a-face/about))
-* PSU clamp (remixed from [LtData2k](https://www.thingiverse.com/LtData2k/about))
+* PSU clamp [_coming soon_] (remixed from [LtData2k](https://www.thingiverse.com/LtData2k/about))
 
 ## Added parts
 * X Idler Knob
